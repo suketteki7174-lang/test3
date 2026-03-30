@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CURAHDAMI SMART SISTEM</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7f7;
+}
+
+/* HEADER */
+.header {
+    padding: 15px;
+}
+
+.header p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.header h2 {
+    margin: 5px 0;
+    color: #0a7c6b;
+    font-size: 18px;
+}
+
+/* TITLE */
+.title {
+    padding: 0 15px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* LIST */
+.list {
+    padding: 15px;
+    padding-bottom: 120px;
+}
+
+/* ITEM */
+.item {
+    background: #d8efec;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    color: black;
+    transition: 0.2s;
+}
+
+.item:hover {
+    transform: scale(1.03);
+    background: #c6e7e3;
+}
+
+.item span {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* TEST GAMBAR */
+.test-img {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* BANNER */
+.berkah-container{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 70px;
+    background: #0a7c6b;
+    overflow: hidden;
+}
+
+.berkah-track{
+    display: flex;
+    width: max-content;
+    animation: scrollRight 20s linear infinite;
+}
+
+.berkah-item{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 50px;
+}
+
+.berkah-item img{
+    height: 40px;
+}
+
+.berkah-item span{
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+/* ANIMASI */
+@keyframes scrollRight{
+    from { transform: translateX(-50%); }
+    to   { transform: translateX(0); }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <p id="tanggal"></p>
+    <h2>Halo, Admin Desa 🔔</h2>
+</div>
+
+<!-- TITLE -->
+<div class="title">Silahkan Pilih Menu</div>
+
+<!-- LIST -->
+<div class="list">
+
+    <a href="kecamatan.html" class="item">
+        <span>📊 Data Kecamatan</span>
+    </a>
+
+    <a href="desa.html" class="item">
+        <span>🏡 Data Desa</span>
+    </a>
+
+    <!-- 🔥 TEST GAMBAR -->
+    <div class="test-img">
+        <p>TEST GAMBAR:</p>
+        <img src="berkah.png" style="width:100px;">
+    </div>
+
+</div>
+
+<!-- BANNER -->
+<div class="berkah-container">
+    <div class="berkah-track">
+        <div class="berkah-item">
+            <img src="berkah.png">
+            <span>BONDOWOSO BERKAH</span>
+        </div>
+        <div class="berkah-item">
+            <img src="berkah.png">
+            <span>BONDOWOSO BERKAH</span>
+        </div>
+        <div class="berkah-item">
+            <img src="berkah.png">
+            <span>BONDOWOSO BERKAH</span>
+        </div>
+    </div>
+</div>
+
+<script>
+
+// TANGGAL
+const hari = new Date().toLocaleDateString("id-ID", {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+});
+document.getElementById("tanggal").innerText = hari;
+
+</script>
+
+</body>
+</html>

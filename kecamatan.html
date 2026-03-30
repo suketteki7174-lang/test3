@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kecamatan</title>
+
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7f7;
+}
+
+/* BACK */
+.btn-back {
+    padding: 15px;
+}
+
+.back-btn {
+    text-decoration: none;
+    color: #0a7c6b;
+    font-weight: 500;
+}
+
+/* HEADER */
+.header {
+    padding: 15px;
+}
+
+.header p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.header h2 {
+    margin: 5px 0;
+    color: #0a7c6b;
+    font-size: 18px;
+}
+
+/* TITLE */
+.title {
+    padding: 0 15px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* LIST */
+.list {
+    padding: 15px;
+}
+
+/* ITEM (PENGGANTI CARD) */
+.item {
+    background: #d8efec;
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    transition: 0.2s;
+}
+
+.item:hover {
+    background: #bfe3df;
+}
+
+.item i {
+    font-size: 28px;
+    margin-right: 15px;
+    color: #0a7c6b;
+}
+
+.item span {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #0a7c6b;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    color: white;
+}
+
+.navbar div {
+    text-align: center;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACK -->
+<div class="btn-back">
+    <a href="awal.html" class="back-btn">← Kembali</a>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+    <p id="tanggal"></p>
+    <h2>KECAMATAN CURAHDAMI</h2>
+</div>
+
+<!-- TITLE -->
+<div class="title">Menu Layanan Kecamatan</div>
+
+<!-- LIST MENU (LINK TETAP SAMA 🔥) -->
+<div class="list">
+
+    <a href="kependudukan-kec.html" class="item">
+        <i class='bx bx-data'></i>
+        <span>Data Kependudukan</span>
+    </a>
+
+    <a href="bantuankec.html" class="item">
+        <i class='bx bx-donate-heart'></i>
+        <span>Data Bantuan</span>
+    </a>
+
+    <a href="kondisikhususkec.html" class="item">
+        <i class='bx bx-user-pin'></i>
+        <span>Kondisi Khusus</span>
+    </a>
+
+    <a href="produkcapilkec.html" class="item">
+        <i class='bx bx-id-card'></i>
+        <span>Produkcapil</span>
+    </a>
+
+    <a href="umkmkec.html" class="item">
+        <i class='bx bx-store'></i>
+        <span>Data UMKM</span>
+    </a>
+
+    <a href="akseskec.html" class="item">
+        <i class='bx bx-health'></i>
+        <span>Akses Kesehatan</span>
+    </a>
+
+    <a href="infrakec.html" class="item">
+        <i class='bx bx-map'></i>
+        <span>Infrastruktur Jalan</span>
+    </a>
+
+</div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div>Home</div>
+    <div>News</div>
+    <div>Info</div>
+    <div>Social</div>
+    <div>Activity</div>
+    <div>Profile</div>
+</div>
+
+<script>
+// TANGGAL OTOMATIS
+const today = new Date();
+document.getElementById("tanggal").innerText =
+    today.toLocaleDateString('id-ID', {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+    });
+</script>
+
+</body>
+</html>
